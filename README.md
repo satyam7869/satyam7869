@@ -1,70 +1,25 @@
-# Hi there 👋, I'm Satyam Prajapati
+[![satyam.data: Satyam Prajapati, Data Engineering](./terminal-banner.png)](https://satyam7869.github.io/)
 
-## Data Engineer | Python | PySpark | SQL | Apache Spark
+**From raw data to reliable pipelines.** I build and document ETL projects with Python, SQL, and PySpark. At Innoscale, I used MySQL to clean and join startup records for operational reporting.
 
-Passionate about building scalable ETL pipelines and solving real-world data engineering problems using Python, PySpark, SQL, and AWS.
+[Portfolio](https://satyam7869.github.io/) · [LinkedIn](https://www.linkedin.com/in/satyamprajapati/) · [Blog](https://datawithsatyam.hashnode.dev/)
 
-### 🚀 Currently Working On
-- Building end-to-end Data Engineering Projects
-- Apache Spark & PySpark
-- ETL Pipeline Development
-- AWS Data Engineering
+## `~/my-projects`
 
-### 🌱 Currently Learning
-- Databricks
-- Delta Lake
-- Apache Airflow
-- Advanced Spark Optimization
+### [E-Commerce Sales ETL](https://github.com/satyam7869/Ecommerce-ETL-Project) · `COMPLETED`
+`CSV → PySpark validation + joins → CSV / Parquet`
 
-### 💻 Tech Stack
+Built an ETL pipeline for customers, orders, and payments. I introduced bad records on purpose to test schema checks, missing values, and duplicates before preparing the outputs for reporting.
 
-**Languages**
-- Python
-- SQL
+### [E-Commerce Lakehouse](https://github.com/satyam7869/ecommerce-lakehouse) · `IN PROGRESS`
+`AWS S3 → Databricks → Bronze`
 
-**Big Data**
-- Apache Spark
-- PySpark
-- Spark SQL
+Set up the Bronze schema in Databricks and profiled sample e-commerce data. I'm working through the ingestion and validation steps before building out the downstream layers.
 
-**Cloud**
-- AWS (S3, IAM, EC2)
+## `~/my-blogs`
 
-**Database**
-- MySQL
+- [Data Engineering Tools (Astras): What They Do & Where They Fit](https://datawithsatyam.hashnode.dev/data-engineering-tools-astras-what-they-do-where-they-fit)
+- [Why I Chose Data Engineering](https://datawithsatyam.hashnode.dev/why-i-chose-data-engineering)
 
-**Tools**
-- Git
-- GitHub
-- Databricks
-- VS Code
-- Power BI
-
-### 📌 Featured Projects
-
-- 🔹 Sales Data ETL Pipeline using PySpark
-- 🔹 AWS Data Engineering Pipeline *(Coming Soon)*
-- 🔹 Power BI Dashboard
-
-### 📫 Connect with Me
-
-- LinkedIn: https://www.linkedin.com/in/satyamprajapati/
-- Email: satyamprajapati689@gmail.com
-
-# Let's Connect <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="26px">
-
-<a target="_blank" href="https://www.linkedin.com/in/satyamprajapati/" target="_blank">
-<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<!-- Thanks to TheDudeThatCode -->
-
-<!--
-**satyam7869/satyam7869** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-
-
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** `Python` `SQL` `PySpark` `Databricks` `AWS S3`  
+**Currently practising:** Spark optimisation and Snowflake.
